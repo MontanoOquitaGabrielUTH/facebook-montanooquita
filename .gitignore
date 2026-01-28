@@ -1,0 +1,34 @@
+# Entorno
+.env
+.env.*
+
+# Python
+*.pyc
+__pycache__/
+
+# Entorno virtual
+venv/
+
+# Base de datos local
+db.sqlite3
+
+# Archivos estáticos generados
+/staticfiles/
+
+# Media (si hay subidas)
+media/
+
+# Logs
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+
+# Tests / cobertura
+.coverage
+htmlcov/
